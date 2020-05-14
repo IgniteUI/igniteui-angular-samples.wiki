@@ -2,7 +2,7 @@
 ## User journey
 
 **Step 1**
-![](<a href="https://ibb.co/TLRqqMV"><img src="https://i.ibb.co/dg6JJ4d/1.png" alt="1" border="0"></a>)
+<a href="https://ibb.co/TLRqqMV"><img src="https://i.ibb.co/dg6JJ4d/1.png" alt="1" border="0"></a>
 
 **Step 2**
 ![](<a href="https://ibb.co/TLRqqMV"><img src="https://i.ibb.co/dg6JJ4d/1.png" alt="1" border="0"></a>)
